@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3er089/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大醫精誠
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er089.xml
+hash: sha256:6bd5bfdf1eba84d8e1d487f30fe7cb06cf9dccf74a6a5f6a439e45bb053ea27f

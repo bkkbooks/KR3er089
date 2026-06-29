@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3er089/T/v1
+canonical_location: https://kanripo.org/bkk/KR3er089/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大醫精誠
+  identifiers:
+    krp: KR3er089
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04410
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er089.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3er089_001-T.yaml, hash: 'sha256:6bd5bfdf1eba84d8e1d487f30fe7cb06cf9dccf74a6a5f6a439e45bb053ea27f'}
+table_of_contents: []
+hash: sha256:e48b912c6b35d9ea468823e5e6cc08cfca4a3d36e3769a267cbd1a1e23f2e656
