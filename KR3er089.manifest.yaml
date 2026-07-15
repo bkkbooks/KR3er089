@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er089/v1
 canonical_location: https://kanripo.org/bkk/KR3er089/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 大醫精誠
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3er089_001.yaml
     hash: sha256:6bd5bfdf1eba84d8e1d487f30fe7cb06cf9dccf74a6a5f6a439e45bb053ea27f
 table_of_contents: []
-hash: sha256:8a5ab3432979e3b2de1edc535de84f4f916c7b6c1b94f3819328669c1022f223
+hash: sha256:750439f7f71b8f015252f7b2b82cbd78d816e9248467dfa13a8de5c7ea7ddf62
